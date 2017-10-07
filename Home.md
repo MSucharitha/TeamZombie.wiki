@@ -1,7 +1,10 @@
 Welcome to the TeamZombie wiki!
 
 Team:
-Jessie
+Jessie @jessieqiu
+
 William
+
 Viraj
+
 Sucharitha
