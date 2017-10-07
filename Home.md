@@ -1,6 +1,7 @@
 Welcome to the TeamZombie wiki!
 
-Team:
+Team members:
+
 [Jessie](https://github.com/jessieqiu)
 
 William
